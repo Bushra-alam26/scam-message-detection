@@ -1,0 +1,11 @@
+[filter "lfs"]
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f
+	process = git-lfs filter-process
+	required = true
+[user]
+	name = BushraAlam26
+	email = 158181423+BushraAlam26@users.noreply.github.com
+[safe]
+	directory = C:/
+	directory = C:/Users/LENOVO/Downloads/HOD-Access-Availability-System-main
